@@ -1,10 +1,9 @@
 {
-    "version":  "1.6.0",
+    "version":  "1.6.1",
     "date":  "2026-12-08",
-    "url":  "https://github.com/Kosoyo/fan-rgb/releases/download/v1.6.0/FanRGB-Setup.exe",
+    "url":  "https://github.com/Kosoyo/fan-rgb/releases/download/v1.6.1/FanRGB-Setup.exe",
     "notes":  [
-                  "Nouvel onglet RAM : change la couleur des barrettes Corsair Vengeance RGB Pro, à part ou comme les ventilateurs.",
-                  "Le pilote d\u0027accès à la RAM (PawnIO) s\u0027installe tout seul avec Fan RGB : une seule autorisation Windows à accepter.",
-                  "Le rapport matériel indique maintenant la RAM installée."
+                  "RAM Corsair : le mode Fixe (et Éteint) fonctionne maintenant.",
+                  "Onglet RAM : aperçu en direct avec des barrettes de RAM, icônes sur les onglets."
               ]
 }
