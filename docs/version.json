@@ -1,9 +1,9 @@
 {
-    "version":  "1.4.0",
+    "version":  "1.5.0",
     "date":  "2026-12-08",
-    "url":  "https://github.com/Kosoyo/fan-rgb/releases/download/v1.4.0/FanRGB-Setup.exe",
+    "url":  "https://github.com/Kosoyo/fan-rgb/releases/download/v1.5.0/FanRGB-Setup.exe",
     "notes":  [
-                  "OpenRGB retiré : l\u0027app pilote uniquement le contrôleur Medion, sans rien télécharger ni installer d\u0027autre.",
-                  "Si aucun contrôleur n\u0027est trouvé, l\u0027app propose de copier un rapport du matériel."
+                  "Nouveau : prise en charge des cartes mères MSI Mystic Light (ex. MAG B550 Torpedo) : prises JRGB, JRAINBOW et LED de la carte.",
+                  "Le rapport matériel donne plus de détails sur les contrôleurs."
               ]
 }
