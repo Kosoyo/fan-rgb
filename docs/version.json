@@ -1,9 +1,8 @@
 {
-    "version":  "1.5.0",
+    "version":  "1.5.1",
     "date":  "2026-12-08",
-    "url":  "https://github.com/Kosoyo/fan-rgb/releases/download/v1.5.0/FanRGB-Setup.exe",
+    "url":  "https://github.com/Kosoyo/fan-rgb/releases/download/v1.5.1/FanRGB-Setup.exe",
     "notes":  [
-                  "Nouveau : prise en charge des cartes mères MSI Mystic Light (ex. MAG B550 Torpedo) : prises JRGB, JRAINBOW et LED de la carte.",
-                  "Le rapport matériel donne plus de détails sur les contrôleurs."
+                  "Correctif MSI Mystic Light : les cartes comme la MAG B550 Torpedo sont maintenant bien détectées."
               ]
 }
