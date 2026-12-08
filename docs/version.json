@@ -1,10 +1,8 @@
 {
-    "version":  "1.3.0",
-    "date":  "2026-12-07",
-    "url":  "https://github.com/Kosoyo/fan-rgb/releases/download/v1.3.0/FanRGB-Setup.exe",
+    "version":  "1.4.0",
+    "date":  "2026-12-08",
+    "url":  "https://github.com/Kosoyo/fan-rgb/releases/download/v1.4.0/FanRGB-Setup.exe",
     "notes":  [
-                  "Site officiel avec téléchargement de la dernière version.",
-                  "Mises à jour intégrées : un bouton « Mise à jour » apparaît dans l\u0027app quand une nouvelle version sort, et elle s\u0027installe en un clic.",
-                  "L\u0027installeur garde tes choix (raccourci, démarrage) lors d\u0027une mise à jour."
+                  "OpenRGB retiré : l\u0027app pilote uniquement le contrôleur Medion, sans rien télécharger ni installer d\u0027autre.,Si aucun contrôleur n\u0027est trouvé, l\u0027app propose de copier un rapport du matériel."
               ]
 }
