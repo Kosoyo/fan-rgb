@@ -1,9 +1,10 @@
 {
-    "version":  "1.6.1",
+    "version":  "1.6.2",
     "date":  "2026-12-08",
-    "url":  "https://github.com/Kosoyo/fan-rgb/releases/download/v1.6.1/FanRGB-Setup.exe",
+    "url":  "https://github.com/Kosoyo/fan-rgb/releases/download/v1.6.2/FanRGB-Setup.exe",
     "notes":  [
-                  "RAM Corsair : le mode Fixe (et Éteint) fonctionne maintenant.",
-                  "Onglet RAM : aperçu en direct avec des barrettes de RAM, icônes sur les onglets."
+                  "RAM Corsair : le mode Fixe n\u0027éteint plus les barrettes, il affiche la couleur choisie.",
+                  "RAM Corsair : la luminosité s\u0027applique en Fixe et en Respiration.",
+                  "Envoi à la RAM plus fiable (attente de la barrette, nouvel essai), et le rapport indique le résultat du dernier envoi."
               ]
 }
