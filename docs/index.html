@@ -115,7 +115,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
       <p class="lead">Fan RGB est une app Windows gratuite pour choisir la couleur et l'effet de tes ventilateurs RGB. Tes réglages sont réappliqués à chaque démarrage du PC.</p>
       <div class="cta">
         <a class="btn" href="https://github.com/Kosoyo/fan-rgb/releases/latest/download/FanRGB-Setup.exe"><svg width="16" height="16" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 1v8M3.5 6 7 9.5 10.5 6M1.5 12.5h11"/></svg>Télécharger pour Windows</a>
-        <span class="meta">Version 1.3.0 · 7 décembre 2026 · Windows 10 et 11 · 0,3 Mo</span>
+        <span class="meta">Version 1.4.0 · 8 décembre 2026 · Windows 10 et 11 · 0,3 Mo</span>
       </div>
       <div class="stage"><img class="shot" src="screenshot.png" width="1060" height="763" alt="La fenêtre de Fan RGB : aperçu du ventilateur allumé en rouge, choix de l'effet, roue de couleur et réglages"></div>
     </div>
@@ -166,10 +166,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
           <p>Les PC MEDION ERAZER équipés du contrôleur USB 04D9:A2EC, utilisé par le logiciel RGBLightCenter. Rien d'autre à installer.</p>
         </div>
         <div class="card">
-          <span class="tag alt">Avec OpenRGB</span>
-          <h3>Toutes les grandes marques</h3>
-          <p>Installe <a href="https://openrgb.org">OpenRGB</a> (gratuit) : Fan RGB le démarre tout seul en arrière-plan et pilote ce qu'il détecte.</p>
-          <ul class="chips"><li>ASUS Aura</li><li>MSI Mystic Light</li><li>Gigabyte RGB Fusion</li><li>ASRock Polychrome</li><li>Corsair</li><li>NZXT</li><li>Lian Li</li><li>Cooler Master</li><li>Thermaltake</li><li>Razer</li></ul>
+          <span class="tag alt">Autre matériel</span>
+          <h3>Ton contrôleur n'est pas reconnu ?</h3>
+          <p>Clique sur la pastille en haut de l'app pour copier un rapport de ton matériel et envoie-le : la prise en charge de nouveaux contrôleurs arrive avec les mises à jour.</p>
         </div>
       </div>
     </div>
@@ -191,7 +190,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
     <div class="wrap">
       <h2>Nouveautés</h2>
       <div class="log">
-        <article class="rel"><div><b>1.3.0<span class="new">Nouveau</span></b><time datetime="2026-12-07">7 décembre 2026</time></div><ul><li>Site officiel avec t&#233;l&#233;chargement de la derni&#232;re version.</li><li>Mises &#224; jour int&#233;gr&#233;es : un bouton &#171; Mise &#224; jour &#187; appara&#238;t dans l&#39;app quand une nouvelle version sort, et elle s&#39;installe en un clic.</li><li>L&#39;installeur garde tes choix (raccourci, d&#233;marrage) lors d&#39;une mise &#224; jour.</li></ul></article>
+        <article class="rel"><div><b>1.4.0<span class="new">Nouveau</span></b><time datetime="2026-12-08">8 décembre 2026</time></div><ul><li>OpenRGB retir&#233; : l&#39;app pilote uniquement le contr&#244;leur Medion, sans rien t&#233;l&#233;charger ni installer d&#39;autre.,Si aucun contr&#244;leur n&#39;est trouv&#233;, l&#39;app propose de copier un rapport du mat&#233;riel.</li></ul></article>
+        <article class="rel"><div><b>1.3.0</b><time datetime="2026-12-07">7 décembre 2026</time></div><ul><li>Site officiel avec t&#233;l&#233;chargement de la derni&#232;re version.</li><li>Mises &#224; jour int&#233;gr&#233;es : un bouton &#171; Mise &#224; jour &#187; appara&#238;t dans l&#39;app quand une nouvelle version sort, et elle s&#39;installe en un clic.</li><li>L&#39;installeur garde tes choix (raccourci, d&#233;marrage) lors d&#39;une mise &#224; jour.</li></ul></article>
         <article class="rel"><div><b>1.2.0</b><time datetime="2026-12-07">7 décembre 2026</time></div><ul><li>D&#233;tection automatique des contr&#244;leurs RGB au lancement.</li><li>Toutes les grandes marques prises en charge via OpenRGB, d&#233;marr&#233; automatiquement s&#39;il est install&#233;.</li><li>Nouvelle ligne &#171; Contr&#244;leurs d&#233;tect&#233;s &#187; dans les r&#233;glages.</li></ul></article>
         <article class="rel"><div><b>1.1.0</b><time datetime="2026-12-07">7 décembre 2026</time></div><ul><li>Rapport mat&#233;riel en un clic quand aucun contr&#244;leur n&#39;est trouv&#233;.</li></ul></article>
         <article class="rel"><div><b>1.0.0</b><time datetime="2026-12-06">6 décembre 2026</time></div><ul><li>Premi&#232;re version : interface sombre, quatre effets, roue de couleur, lancement au d&#233;marrage et installeur.</li></ul></article>
@@ -204,7 +204,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
       <h2>Questions fréquentes</h2>
       <div class="faq">
         <details><summary>Fan RGB est-il gratuit ?</summary><p>Oui, entièrement, sans publicité ni compte à créer.</p></details>
-        <details><summary>Mes ventilateurs ne changent pas de couleur</summary><p>Regarde la ligne « Contrôleurs détectés » dans les réglages. Si un contrôleur est trouvé mais que rien ne bouge, les ventilateurs sont sans doute branchés sur un hub autonome (souvent avec un bouton LED sur le boîtier) au lieu de la prise ARGB de la carte mère. Si aucun contrôleur n'est trouvé, installe OpenRGB, ou clique sur la pastille en haut de l'app pour copier un rapport de ton matériel.</p></details>
+        <details><summary>Mes ventilateurs ne changent pas de couleur</summary><p>Regarde la ligne « Contrôleurs détectés » dans les réglages. Si un contrôleur est trouvé mais que rien ne bouge, les ventilateurs sont sans doute branchés sur un hub autonome (souvent avec un bouton LED sur le boîtier) au lieu de la prise ARGB de la carte mère. Si aucun contrôleur n'est trouvé, clique sur « Rechercher » pour relancer la détection, ou sur la pastille en haut de l'app pour copier un rapport de ton matériel.</p></details>
         <details><summary>Comment mettre à jour ?</summary><p>L'app vérifie au lancement si une nouvelle version existe. Si oui, un bouton « Mise à jour » apparaît en haut : elle se télécharge, s'installe et se relance toute seule, en gardant tes réglages.</p></details>
         <details><summary>Comment désinstaller ?</summary><p>Paramètres de Windows › Applications › Applications installées › Fan RGB › Désinstaller. Tu peux choisir de garder ou d'effacer tes réglages.</p></details>
         <details><summary>Est-ce que ça ralentit mon PC ?</summary><p>Non. Une fois les couleurs envoyées au contrôleur, c'est lui qui gère l'effet : tu peux fermer l'app.</p></details>
@@ -215,7 +215,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
   <section class="band end">
     <div class="wrap">
       <h2>Prêt à changer de couleur ?</h2>
-      <p class="lead">Version 1.3.0, publiée le 7 décembre 2026.</p>
+      <p class="lead">Version 1.4.0, publiée le 8 décembre 2026.</p>
       <a class="btn" href="https://github.com/Kosoyo/fan-rgb/releases/latest/download/FanRGB-Setup.exe"><svg width="16" height="16" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 1v8M3.5 6 7 9.5 10.5 6M1.5 12.5h11"/></svg>Télécharger Fan RGB</a>
     </div>
   </section>
