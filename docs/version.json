@@ -1,8 +1,11 @@
 {
-    "version":  "1.7.0",
+    "version":  "1.7.1",
     "date":  "2026-12-09",
-    "url":  "https://github.com/Kosoyo/fan-rgb/releases/download/v1.7.0/FanRGB-Setup.exe",
+    "url":  "https://github.com/Kosoyo/fan-rgb/releases/download/v1.7.1/FanRGB-Setup.exe",
+    "sha256":  "ddb26a9e0ed0ec76910d03ef02c23d377ecfaa39643c1cf1e54df398b9d66a5c",
+    "sig":  "OTyAS3jHRYF80bu2XefJnahvzbE3MGLLTDLfXwfkERavoRHTWMH3BHbdzogF0Xa7AVHF+6o2lJkbvQC9pASzhO5VmpJl/ElEp2jST3Cv9qISptdddyFYG55FLC9ix8kNvJoOENYx4B0YttsrhG5HB7puj5Y59Ul7oMuYi8tq/NKLFWO3izhTKGJUJ0EPaFN8/Qso9nWR8HTBb94Ll3MiEp2jYwRjNKa93zJSz8O7TixqJ0vkXR6lbqtjCyu7wBR1Rr+lVa+p/LKVWIHz75kQnJ+2jrts6bPIWDtzbhlCTiW2dpHqglPJUf6gZ/aXEbV5q9T+yUduaurgjE/JXJ9lAL0T8eoDqIIwkuH583f61aj4ecy4GAwtCbP2HV0gQE36BvTb79hl2H+SMxTZazalrEMsL8SST4KnVHE+rKgkkYzfVNa3yZ2L+LF1zJeLMcqgy7a3fHv1eTJDqmGOcOQG6PCrrhTDnScjxoA2v9Gp1Ckf643gYaydiu0zqfdd8tJW",
     "notes":  [
-                  "Nouvelle interface : barre latérale avec Tableau de bord, Ventilateurs, RAM et Paramètres.,Nouveau sélecteur de couleur (carré, teinte, HEX et R/G/B) et aperçus animés des ventilateurs et des barrettes.,Rapport matériel et mises à jour accessibles depuis la barre latérale."
+                  "Sécurité : les mises à jour sont désormais signées et vérifiées avant installation.",
+                  "Sécurité : protections ajoutées au site."
               ]
 }
