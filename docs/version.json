@@ -1,11 +1,11 @@
 {
-    "version":  "1.7.1",
-    "date":  "2026-12-09",
-    "url":  "https://github.com/Kosoyo/fan-rgb/releases/download/v1.7.1/FanRGB-Setup.exe",
-    "sha256":  "ddb26a9e0ed0ec76910d03ef02c23d377ecfaa39643c1cf1e54df398b9d66a5c",
-    "sig":  "OTyAS3jHRYF80bu2XefJnahvzbE3MGLLTDLfXwfkERavoRHTWMH3BHbdzogF0Xa7AVHF+6o2lJkbvQC9pASzhO5VmpJl/ElEp2jST3Cv9qISptdddyFYG55FLC9ix8kNvJoOENYx4B0YttsrhG5HB7puj5Y59Ul7oMuYi8tq/NKLFWO3izhTKGJUJ0EPaFN8/Qso9nWR8HTBb94Ll3MiEp2jYwRjNKa93zJSz8O7TixqJ0vkXR6lbqtjCyu7wBR1Rr+lVa+p/LKVWIHz75kQnJ+2jrts6bPIWDtzbhlCTiW2dpHqglPJUf6gZ/aXEbV5q9T+yUduaurgjE/JXJ9lAL0T8eoDqIIwkuH583f61aj4ecy4GAwtCbP2HV0gQE36BvTb79hl2H+SMxTZazalrEMsL8SST4KnVHE+rKgkkYzfVNa3yZ2L+LF1zJeLMcqgy7a3fHv1eTJDqmGOcOQG6PCrrhTDnScjxoA2v9Gp1Ckf643gYaydiu0zqfdd8tJW",
+    "version":  "1.8.0",
+    "date":  "2026-12-19",
+    "url":  "https://github.com/Kosoyo/fan-rgb/releases/download/v1.8.0/FanRGB-Setup.exe",
+    "sha256":  "02684f375d34c658174a3a43705763f664522dfd228e77246bbe7a89f5af74c3",
+    "sig":  "PZ6QVD166N0JRC4m3sqrMTQmkIxBcpR11PDRUwgnlcUSLR9sVTv7wLkTTKhKmnczyU1KqsPvv30INL3Fk2aUKMLRWizeBHbPz9mXP4yd02y+i7QpPlci3VSTgxtA7v7f5HE9Hkagt2WUQc+oK/WFnCGYN6Nyz/OMBnI7Nqgm2A2OFEfADxi8JUZv+fJ9kMmQNxfgtaZaXz0iSIbmSKbFPsJEqjhyEeTf3HyYLl82aNKjYKj3fG1zwjuATAXl15UlplB66x3GOqffr3Q1in3JWgE08onYCjCTxNuXgy8yTw0r+rwAlvJrdzXL0iTHrLPtKJ6YJ+Xd3g0tWXq7FyAygAGB0x9t6WIoClC+4xzxxmZYc5MMrCb+TNIAlYR1+D2rn2retIPjZp+R7jnn8Jk79JjFRGMSc0gjQxW45PIVdV3zRspxavNTg+TYsv4bd88GHyYrkt4Ctv6ujJmnfdMItMcBojVGi3nU7R8UJzh0y54IHPLQVIKB/M0BHYgZyIJb",
     "notes":  [
-                  "Sécurité : les mises à jour sont désormais signées et vérifiées avant installation.",
-                  "Sécurité : protections ajoutées au site."
+                  "Nouveau : la RAM M RED RGB (DDR4) est prise en charge dans l\u0027onglet RAM.",
+                  "Le pilote nécessaire s\u0027installe avec Fan RGB : il suffit d\u0027accepter une fois l\u0027autorisation Windows."
               ]
 }
