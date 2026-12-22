@@ -1,11 +1,10 @@
 {
-    "version":  "1.8.0",
-    "date":  "2026-12-19",
-    "url":  "https://github.com/Kosoyo/fan-rgb/releases/download/v1.8.0/FanRGB-Setup.exe",
-    "sha256":  "02684f375d34c658174a3a43705763f664522dfd228e77246bbe7a89f5af74c3",
-    "sig":  "PZ6QVD166N0JRC4m3sqrMTQmkIxBcpR11PDRUwgnlcUSLR9sVTv7wLkTTKhKmnczyU1KqsPvv30INL3Fk2aUKMLRWizeBHbPz9mXP4yd02y+i7QpPlci3VSTgxtA7v7f5HE9Hkagt2WUQc+oK/WFnCGYN6Nyz/OMBnI7Nqgm2A2OFEfADxi8JUZv+fJ9kMmQNxfgtaZaXz0iSIbmSKbFPsJEqjhyEeTf3HyYLl82aNKjYKj3fG1zwjuATAXl15UlplB66x3GOqffr3Q1in3JWgE08onYCjCTxNuXgy8yTw0r+rwAlvJrdzXL0iTHrLPtKJ6YJ+Xd3g0tWXq7FyAygAGB0x9t6WIoClC+4xzxxmZYc5MMrCb+TNIAlYR1+D2rn2retIPjZp+R7jnn8Jk79JjFRGMSc0gjQxW45PIVdV3zRspxavNTg+TYsv4bd88GHyYrkt4Ctv6ujJmnfdMItMcBojVGi3nU7R8UJzh0y54IHPLQVIKB/M0BHYgZyIJb",
+    "version":  "1.9.0",
+    "date":  "2026-12-22",
+    "url":  "https://github.com/Kosoyo/fan-rgb/releases/download/v1.9.0/FanRGB-Setup.exe",
+    "sha256":  "becc1958ffe46ca6e063629c8cf3de6158e61b45beca1757ae043980c4a3504d",
+    "sig":  "PvfkIo2LouxKCVTk9AdlBvr2EoBB+uaYYKSb7KISzKmGKj9tnb/zy1K8UPnWbDlhpNk0YkibIxi1yjbui6Yz1lnmB/vHWLKNLzuhUzaMbMnjy3O6buykQDs0t714khPKRNa9h4FWetqQ7NB6XjtPwxK38Yo9wxlcEd5XFmSkMa+ny2Ds8fZirMo4u8T29a7zLj8cZuSTm6hWIQc1rIoKEZljq95p1O55gKPvFpw47LUdv29ZBWeRUTDO47sA03CNS945i8AggxFE0S9a3bm2lXaxdKifSDuseHTHVM29SgKkncInP++V9FR2XXbbgzr2m/VPeh8s7SFUFHFLGgZ+d6kMClHjcnB7cgmqLQadpqDN/d5nmEM1YCuri4JXC+BpFDI6GUTU0eyONS8hnWdudlVSTbEKbOPW+Xe6no+6/PMuUsbVZp63VClxB8Wm9vdZr07V7EfNURgMYv+N2wVKd9KlWLgm9TapZwQxz0mHPSjidRAnDXPo0nodqe4UgaBC",
     "notes":  [
-                  "Nouveau : la RAM M RED RGB (DDR4) est prise en charge dans l\u0027onglet RAM.",
-                  "Le pilote nécessaire s\u0027installe avec Fan RGB : il suffit d\u0027accepter une fois l\u0027autorisation Windows."
+                  "Nouveau : les cartes mères ASUS Aura (ex. ROG STRIX B550-A) sont prises en charge : LED de la carte, prises RGB 12 V et ARGB 5 V."
               ]
 }
