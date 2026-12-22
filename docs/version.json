@@ -1,11 +1,10 @@
 {
-    "version":  "1.9.2",
+    "version":  "1.9.3",
     "date":  "2026-12-22",
-    "url":  "https://github.com/Kosoyo/fan-rgb/releases/download/v1.9.2/FanRGB-Setup.exe",
-    "sha256":  "4f66243750e5cf1c91abbe30efcc5b957335449dee5c5aabd4602d2e1e96ff3c",
-    "sig":  "WxW3nFbji/UDI07l3ncRXZPsfRT1PXqipyDmIsK856PvKjNc6ANeiYvZawAyQNwId/wodV0up0sVAa9sbPevismY5h5TKjrJhuNCO7qcZ5qkAiqa6Y1AgQEcKWKdKf21JVzmDsGadGalbyRxofP6RlBXb9LeSgW8jjaZqm6jdjHPoaHY1xQq7173gvAX+nNyLywlWBwkqxZVz//BTXrsr5p4Y/zdQZ9eKfW4/Ng+eqiGgN+yPE+mdkR1svjCfOUEir+133Vbjb1Yv03Vj0C2CwDiFXdcnfEDUKr9s2GCHIZ4MBbLLHd6kB91BdR18+Z6VzpXQQavQ/4K5v5/9HYT7mRjrr4WMNj1VWTPViflzzhRoqu+3D7Rt13NC6Pv3mmxgI5qu7IMNUbdTPaxFohe8JIXEW5Xb2CHHGbsuU+dPGLHJUejHz+SdM/guAMcxYhQBpu4uwD72qs9ZBFGWqaQP3DI4iUzq9GH1TPJXhnJ8lt1gWW0F8Iw5VAn24BE6HxT",
+    "url":  "https://github.com/Kosoyo/fan-rgb/releases/download/v1.9.3/FanRGB-Setup.exe",
+    "sha256":  "40cf70718decc814ed3fc74e37e04151be42e5b476570f86e33b30dfbc2515b5",
+    "sig":  "VRBimpVCI3wVCQvfgvAzYWGYgAqn+igLwOZxvVONsjcFrgjPelfmKSAL9rdXCD95DI7YkhPAbMHCJZBdB7eKdqadHsEkWnjg+aTml1AycoPxuUcR0v6Xh+kaXQY3pYF8ZAxycsjG6ho0YZOiiCbm5MRrgk1Xl9+hSFZBCXsVDRp+7v/t1Cv/LI2dpkBezk7fLUHSS5BBSCXnZgT9lvO02Y+V4bTOsvFWXnv9bfPjcHkKO7WMoI5ooBqiPEOMHh2ir0RFs3YOSSuQuJBoAN0xj2KzE/O9g194E7Y6CiKLiEKlfoil1q3xqsEIPLeTjqR0eYPqrLFIjtUdzL2YXKJcfmJSB6uUMiEylML1D5GuFyR16mCIgkOslAi3kKfs1FNH90WFcNmR//YGlYTIboMOrw5VVSroVrh1uNr+8fQt4ue8xQAVYSBb/b0sUgTwFkwWjAklV7r0fFPjKm1oRjAgzlBoNioyquV1wzT78C48BWU7usPqcHVrUZv3NkUU2Y3y",
     "notes":  [
-                  "Cartes ASUS : l\u0027appli prévient quand Armoury Crate est lancé (il remplace les couleurs de Fan RGB) et explique comment l\u0027arrêter ou le désinstaller.",
-                  "Dès qu\u0027Armoury Crate s\u0027arrête, Fan RGB remet tout seul tes couleurs."
+                  "Cartes ASUS : correction de l\u0027envoi des couleurs (la carte attend une validation après chaque changement, et chaque prise reçoit maintenant sa propre couleur)."
               ]
 }
